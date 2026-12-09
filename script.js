@@ -1,5 +1,5 @@
 const BAND_CATEGORIES = ["Estudio", "Vivo", "Recopilatorio", "Single/EP", "Bootleg", "Box"];
-const SOLO_CATEGORIES = ["Estudio", "Vivo", "Box"];
+const SOLO_CATEGORIES = ["Estudio", "Vivo", "Single/EP", "Box"];
 const FORMAT_OPTIONS = ["Vinilo", "CD", "Digital", "Cassette", "DVD", "Blu-ray"];
 
 const db = firebase.firestore();

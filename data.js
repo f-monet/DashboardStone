@@ -8,7 +8,7 @@
 // artist: "The Rolling Stones" o el nombre del integrante/solista
 // ============================================================================
 
-const APP_VERSION = "1.9";
+const APP_VERSION = "1.10";
 
 function slug(...parts) {
   return parts
@@ -346,6 +346,25 @@ const SOLO_ALBUMS = [
   album("Mick Jagger", 2001, "Goddess in the Doorway", "Estudio"),
   album("Mick Jagger", 2011, "SuperHeavy", "Estudio", "", "", "Proyecto SuperHeavy (Jagger, Joss Stone, Dave Stewart, A.R. Rahman, Damian Marley)."),
   album("Mick Jagger", 2001, "Being Mick", "Vivo", "", "", "Documental para TV (ABC), dirigido por Kevin Macdonald y Jim Gable."),
+  album("Mick Jagger", 1970, "Memo from Turner", "Single/EP", "", "Decca", "Lado B: \"Natural Magic\". Su primer single a nombre propio, del soundtrack de la película \"Performance\" (coescrito con Keith Richards)."),
+  album("Mick Jagger", 1985, "Dancing in the Street", "Single/EP", "", "EMI America", "Dueto a nombre de \"David Bowie and Mick Jagger\". Single benéfico para Live Aid 1985; #1 en UK, su único #1 UK fuera de los Stones."),
+  album("Mick Jagger", 1985, "Just Another Night", "Single/EP", "", "Columbia/CBS", "De She's the Boss."),
+  album("Mick Jagger", 1985, "Lucky in Love", "Single/EP", "", "Columbia/CBS", "De She's the Boss."),
+  album("Mick Jagger", 1985, "Hard Woman", "Single/EP", "", "Columbia/CBS", "De She's the Boss."),
+  album("Mick Jagger", 1987, "Let's Work", "Single/EP", "", "CBS/Columbia", "De Primitive Cool."),
+  album("Mick Jagger", 1987, "Throwaway", "Single/EP", "", "CBS/Columbia", "De Primitive Cool."),
+  album("Mick Jagger", 1987, "Say You Will", "Single/EP", "", "CBS/Columbia", "De Primitive Cool. Solo editado en Europa."),
+  album("Mick Jagger", 1993, "Sweet Thing", "Single/EP", "", "Atlantic", "De Wandering Spirit."),
+  album("Mick Jagger", 1993, "Don't Tear Me Up", "Single/EP", "", "Atlantic", "De Wandering Spirit."),
+  album("Mick Jagger", 1993, "Out of Focus", "Single/EP", "", "Atlantic", "De Wandering Spirit."),
+  album("Mick Jagger", 1993, "Evening Gown", "Single/EP", "", "Atlantic", "De Wandering Spirit. Solo editado en Europa."),
+  album("Mick Jagger", 1993, "Angel in My Heart", "Single/EP", "", "Atlantic", "De Wandering Spirit. Solo editado en Europa — dato de menor certeza, conviene verificarlo."),
+  album("Mick Jagger", 2001, "God Gave Me Everything", "Single/EP", "", "Virgin", "De Goddess in the Doorway, co-escrito y producido con Lenny Kravitz."),
+  album("Mick Jagger", 2002, "Visions of Paradise", "Single/EP", "", "Virgin", "De Goddess in the Doorway, co-escrito con Rob Thomas."),
+  album("Mick Jagger", 2004, "Old Habits Die Hard", "Single/EP", "", "", "Del soundtrack de la película \"Alfie\"; música de Dave Stewart, letra de Jagger. Ganó el Globo de Oro a mejor canción original."),
+  album("Mick Jagger", 2017, "Gotta Get a Grip / England Lost", "Single/EP", "", "Polydor / Interscope", "Doble lado A sorpresa; \"England Lost\" con la participación de Skepta. Comentario satírico sobre el Brexit y la era Trump."),
+  album("Mick Jagger", 2021, "Eazy Sleazy", "Single/EP", "", "Polydor", "Single suelto sobre la pandemia, con Dave Grohl en batería/bajo/guitarra."),
+  album("Mick Jagger", 2022, "Strange Game", "Single/EP", "", "Polydor / Universal", "Single suelto, tema de la serie de Apple TV+ \"Slow Horses\", co-escrito con Daniel Pemberton."),
 
   // --- Keith Richards ---
   album("Keith Richards", 1988, "Talk Is Cheap", "Estudio", "", "", "Con los X-Pensive Winos."),

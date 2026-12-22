@@ -1,6 +1,6 @@
 # Rolling Stones — Dashboard de Discografía
 
-Página para controlar la colección de discos de The Rolling Stones. Versión actual: **v1.11** (visible al pie de la página).
+Página para controlar la colección de discos de The Rolling Stones. Versión actual: **v1.12** (visible al pie de la página).
 
 ## Qué es
 
@@ -31,6 +31,7 @@ Para acceder desde el celular vía internet, se puede publicar con **GitHub Page
 
 ## Historial de versiones
 
+- **v1.12**: los archivos `style.css`, `data.js` y `script.js` se cargan con `?v=X.X` en la URL, para que el navegador siempre traiga la versión nueva en vez de servir una copia vieja en caché (pasaba que después de desplegar una actualización, la página podía seguir viéndose igual hasta hacer un refresco forzado). A partir de ahora, esto se actualiza en cada versión.
 - **v1.11**: ajustes de layout en pantallas de escritorio — la página ya no queda limitada a 900px de ancho (ahora usa hasta 1600px), así que la tabla y sus columnas se leen mucho mejor. Los filtros de categoría ya no necesitan scroll horizontal: ahora pasan a la línea de abajo y se acomodan solos (wrap) en vez de recortarse.
 - **v1.10**: agrega los singles solistas de Mick Jagger, que no tenía ninguno cargado (solo los álbumes). Suma "Gotta Get a Grip / England Lost" (2017, el que disparó la revisión) y otros 18 más: su primer single ("Memo from Turner", 1970), el dueto con Bowie "Dancing in the Street" (1985), los singles de sus 4 álbumes de estudio, "Old Habits Die Hard" (ganador de un Globo de Oro) y sus singles sueltos más recientes ("Eazy Sleazy" 2021, "Strange Game" 2022). Se agrega "Single/EP" como categoría de filtro para la discografía solista (antes solo existía para la banda).
 - **v1.9**: los filtros de categoría (Estudio, Vivo, Recopilatorio, etc.) pasan a ser multi-selección — se puede tildar, por ejemplo, "Estudio" y "Box" al mismo tiempo para verlos juntos, en vez de tener que elegir uno solo por vez.
@@ -46,7 +47,7 @@ Para acceder desde el celular vía internet, se puede publicar con **GitHub Page
 
 ## Próximos pasos
 
-- v1.12 (posible): agregar login simple para que solo el dueño pueda editar, y así cerrar las reglas de Firestore.
+- v1.13 (posible): agregar login simple para que solo el dueño pueda editar, y así cerrar las reglas de Firestore.
 - Revisar y corregir la data cargada (puede tener errores u omisiones).
 - La lista de bootlegs es una selección curada, no exhaustiva — se puede seguir ampliando.
 - Podría faltar alguna edición regional muy específica (compilados solo-mercado, variantes de vinilo de los 70s/80s, etc.) — se agregan a medida que se detecten.

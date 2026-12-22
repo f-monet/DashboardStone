@@ -1,11 +1,12 @@
 <!DOCTYPE html>
+<!-- Los ?v=X.X de style.css/data.js/script.js fuerzan a refrescar caché del navegador en cada versión nueva; actualizarlos junto con APP_VERSION en data.js. -->
 <html lang="es">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rolling Stones — Control de Discografía</title>
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>👅</text></svg>">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=1.12">
 </head>
 <body>
   <header class="app-header">
@@ -65,7 +66,7 @@
   <script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-app-compat.js"></script>
   <script src="https://www.gstatic.com/firebasejs/12.19.0/firebase-firestore-compat.js"></script>
   <script src="firebase-config.js"></script>
-  <script src="data.js"></script>
-  <script src="script.js"></script>
+  <script src="data.js?v=1.12"></script>
+  <script src="script.js?v=1.12"></script>
 </body>
 </html>

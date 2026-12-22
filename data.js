@@ -8,7 +8,7 @@
 // artist: "The Rolling Stones" o el nombre del integrante/solista
 // ============================================================================
 
-const APP_VERSION = "1.11";
+const APP_VERSION = "1.12";
 
 function slug(...parts) {
   return parts

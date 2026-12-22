@@ -1,6 +1,6 @@
 # Rolling Stones — Dashboard de Discografía
 
-Página para controlar la colección de discos de The Rolling Stones. Versión actual: **v1.10** (visible al pie de la página).
+Página para controlar la colección de discos de The Rolling Stones. Versión actual: **v1.11** (visible al pie de la página).
 
 ## Qué es
 
@@ -31,6 +31,7 @@ Para acceder desde el celular vía internet, se puede publicar con **GitHub Page
 
 ## Historial de versiones
 
+- **v1.11**: ajustes de layout en pantallas de escritorio — la página ya no queda limitada a 900px de ancho (ahora usa hasta 1600px), así que la tabla y sus columnas se leen mucho mejor. Los filtros de categoría ya no necesitan scroll horizontal: ahora pasan a la línea de abajo y se acomodan solos (wrap) en vez de recortarse.
 - **v1.10**: agrega los singles solistas de Mick Jagger, que no tenía ninguno cargado (solo los álbumes). Suma "Gotta Get a Grip / England Lost" (2017, el que disparó la revisión) y otros 18 más: su primer single ("Memo from Turner", 1970), el dueto con Bowie "Dancing in the Street" (1985), los singles de sus 4 álbumes de estudio, "Old Habits Die Hard" (ganador de un Globo de Oro) y sus singles sueltos más recientes ("Eazy Sleazy" 2021, "Strange Game" 2022). Se agrega "Single/EP" como categoría de filtro para la discografía solista (antes solo existía para la banda).
 - **v1.9**: los filtros de categoría (Estudio, Vivo, Recopilatorio, etc.) pasan a ser multi-selección — se puede tildar, por ejemplo, "Estudio" y "Box" al mismo tiempo para verlos juntos, en vez de tener que elegir uno solo por vez.
 - **v1.8**: agrega documentales de la banda y de integrantes: "Stones in Exile" (2010), "Charlie Is My Darling" en su edición estándar (distinta del box Super Deluxe ya cargado), "My Life as a Rolling Stone" (2022, serie BBC), "Being Mick" de Mick Jagger, "Keith Richards: Under the Influence", "The Quiet One" y "Somebody Up There Likes Me" de Ron Wood. Corrección importante: **"The Quiet One" es sobre Bill Wyman, no sobre Charlie Watts** (ambos comparten el apodo "el callado"), así que quedó cargado en la discografía de Wyman. "Crossfire Hurricane", "25x5" y "Olé Olé Olé!" ya estaban cargados desde la v1.7.
@@ -45,7 +46,7 @@ Para acceder desde el celular vía internet, se puede publicar con **GitHub Page
 
 ## Próximos pasos
 
-- v1.11 (posible): agregar login simple para que solo el dueño pueda editar, y así cerrar las reglas de Firestore.
+- v1.12 (posible): agregar login simple para que solo el dueño pueda editar, y así cerrar las reglas de Firestore.
 - Revisar y corregir la data cargada (puede tener errores u omisiones).
 - La lista de bootlegs es una selección curada, no exhaustiva — se puede seguir ampliando.
 - Podría faltar alguna edición regional muy específica (compilados solo-mercado, variantes de vinilo de los 70s/80s, etc.) — se agregan a medida que se detecten.
